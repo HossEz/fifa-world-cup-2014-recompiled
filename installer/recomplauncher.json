@@ -17,7 +17,7 @@
       ]
     }
   ],
-  "start": { "program": ["Launcher.exe"] },
+  "start": { "program": ["Launcher.exe"], "opens": "launcher" },
   "saves": ["{install}/saves"],
   "config": [
     {
@@ -140,5 +140,14 @@
       ],
       "defaults": { "anisotropic_override": "3" }
     }
-  ]
+  ],
+  "system": {
+    "windows": { "version": "10", "graphics": { "d3d12": "12" } },
+    "minimum": {
+      "os": "Windows 10 or 11, 64-bit",
+      "cpu": "A modern 64-bit processor with SSE4.2",
+      "gpu": "Direct3D 12, with up-to-date drivers"
+    },
+    "notes": "The game relies more on the graphics card than the processor. Integrated graphics run it poorly, especially Intel's."
+  }
 }
